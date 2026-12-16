@@ -4,7 +4,7 @@
 # Samuel Portela
 Minha parte foi identificar e modificar o código diretamente, porém usei o Claude para idenficar os erros de forma mais rápida e tentei dar o meu jeito no código.
 
-# Marcos Pimenta
+# Marcos Vinícius
 Minha parte foi criar o repositório do GitHub e revisar o código de forma mais aprofundada, com o auxílio do John.
 
 # John Pimenta
